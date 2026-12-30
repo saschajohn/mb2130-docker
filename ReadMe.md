@@ -38,6 +38,9 @@ docker-compose up -d
 
 ### Note
 
+For a Raspberry Pi there is now a native driver that needs no qemu, see [MB2130-Native](MB2130-Native/README.md).
+The rest of this note is about the original x86_64 image.
+
 Since this image is x86_64 only due to the driver binaries, it can't be run on other architectures.
 However there is a possibility to run it on a RaspberryPi 4 linux/arm/v7 with the help of qemu.
 
