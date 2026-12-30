@@ -1,0 +1,9 @@
+vlines|vlines.ps|PageSize=A4 Duplex=None|1
+hlines|hlines.ps|PageSize=A4 Duplex=None|1
+black|black.ps|PageSize=A4 Duplex=None|1
+grad|grad.ps|PageSize=A4 Duplex=None|1
+edge_greys|edge_greys.ps|PageSize=A4 Duplex=None|1
+checks|checks.ps|PageSize=A4 Duplex=None|1
+flush|flush.ps|PageSize=A4 Duplex=None|1
+mixed6|mixed6.ps|PageSize=A4 Duplex=None|1
+corners|corners.ps|PageSize=A4 Duplex=None|1
